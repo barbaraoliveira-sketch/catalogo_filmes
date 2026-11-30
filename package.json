@@ -1,0 +1,25 @@
+{
+  "name": "catalogo_filmes",
+  "version": "1.0.0",
+  "description": "Catalogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabel.",
+  "keywords": [
+    "HTML",
+    "CSS",
+    "HTML-Sêmantico",
+    "tabela",
+    "filmes",
+    "lançamentos",
+    "cinema",
+    "acessibilidade"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "http://github.com/endereco-do-meu-repositorio"
+  },
+  "license": "ISC",
+  "author": "barbara",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
