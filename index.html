@@ -11,11 +11,107 @@
 <body>
     <!-- Cabeçalho -->
     <header>
-
+        <header class="conteudo-principal_header">
+            <h1>Catálogo de Filmes</h1>
+            <p class="descricao">Catálogo de Filmes Dos Vingadores</p>
+        </header>
     </header>
 
     <!-- Conteudo principal -->
-     <main>
+     <main class="conteudo-principal">
+
+        <table class="tabela-notas">
+            <!-- descrição da tabela para os leitores de tela -->
+            <caption>Filmes Vingadores</caption>
+
+                <thead>
+                    <tr>
+                         <!-- Criar os cabeçalhos das linhas da tabela  th = table header-->
+                        <th scope="col" rowspan="2">Cartaz</th>
+                        <th scope="col" rowspan="2">Sinópse</th>
+                        <th scope="col" rowspan="2">Trailer</th>
+                        <th scope="col" rowspan="2">Atores</th>
+                        <th scope="col" rowspan="2">Data Lançamento</th>
+                        <th scope="col" rowspan="2">Narração Sinópse</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- HOMEM ARANHA -->
+                    <tr>
+                        <th>
+                            <img src="./src/img/cartaz/homem-aranha.webp" alt="cartaz homem aranha: um novo dia" width="80">
+                        </th>
+                        <td>É um novo dia para Peter Parker. <br>
+                            Peter passa por uma mudança que talvez <br>
+                            nem ele tenha o poder de controlar. <br>
+                            Mas essa transformação também pode ser a <br>
+                            única coisa capaz de deter uma surpreendente <br>
+                            nova ameaça à cidade e às pessoas que ele ama</td>
+                        <td>
+                            <iframe width="360" height="200" 
+                            src="https://www.youtube.com/embed/PlulyWs1kS4?si=dgXSE9hT19tc03QX" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td>Tom Holland <br> Sadie Sink <br> Jacob Batalon <br> Zendaya</td>
+                        <td>29/07/2026</td>
+                        <td>
+                            <audio src="./src/audio/sinopse-homem-aranha.mp3" controls>audio Homem-Aranha</audio>
+                        </td>
+                    </tr>
+
+                    <!-- HOMEM DE FERRO -->
+                    <tr>
+                        <th>
+                            <img src="./src/img/cartaz/homem-de-ferro.webp" alt="cartaz homem de ferro" width="80">
+                        </th>
+                        <td>Tony Stark é um industrial bilionário, <br>
+                            que também é um brilhante inventor. <br>
+                            Ao ser sequestrado ele é obrigado por terroristas <br>
+                            a construir uma arma devastadora</td>
+                        <td>
+                            <iframe width="360" height="200" 
+                            src="https://www.youtube.com/embed/aKkud2sqd1o?si=AjINj7xvLDp03iJi" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td>Robert Downey Jr <br> Terrence Howard <br> Jeff Bridges</td>
+                        <td>30/04/2008</td>
+                        <td>
+                            <audio src="./src/audio/sinopse-homem-de-ferro.mp3" controls>audio Homem de Ferro</audio>
+                        </td>
+                    </tr>
+
+                        <!-- CAPITÃO AMÉRICA -->
+                    <tr>
+                        <th>
+                            <img src="./src/img/cartaz/capitao-america.webp" alt="cartaz homem de ferro" width="80">
+                        </th>
+                        <td>:Depois do ataque de Ultron, os políticos decidem <br> 
+                            controlar os Vingadores, já que suas ações <br>
+                             afetam toda a humanidade.</td>
+                        <td>
+                            <iframe width="360" height="200" 
+                            src="https://www.youtube.com/embed/FRLYZn5PGuA?si=NCAQZA-EQseTl2pG" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td>Chris Evans <br> Robert Downey Jr <br> Scarlett Johansson</td>
+                        <td> 05/05/2016</td>
+                        <td>
+                            <audio src="./src/audio/sinopse-capitao-america.mp3" controls>audio Capitao america</audio>
+                        </td>
+                    </tr>
+
+                    
+                </tbody>
+
+
+        </table>
 
      </main>
 

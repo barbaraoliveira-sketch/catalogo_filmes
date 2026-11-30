@@ -1,0 +1,53 @@
+@import url(./reset.css);
+
+body{
+    padding: 40px 20px;
+    background-color: #f3f6fb;
+    color: #003a90;
+    font-family: Helvetica, sans-serif;
+}
+
+.conteudo-principal{
+    width: 1500px;
+    margin: 0 auto;
+}
+
+.conteudo-principal_header{
+    width: 1500px;
+    margin: 0 auto;
+    background-color: #523a07;
+    border-radius: 10px;
+}
+
+.conteudo-principal_header h1{
+    margin-bottom: 8px;
+    color: #cebe7a;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.descricao{
+    margin: 0 0 24px;
+    color: #cac170;
+    text-align: center;
+}
+
+.tabela-notas{
+    width: 1500px;
+    border-collapse: collapse;
+    /* overflow: hidden */
+    background-color: #fff;
+    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
+
+   
+}
+
+.tabela-notas caption{
+    padding: 16px;
+    background-color: #523a07;
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: bold;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+}
